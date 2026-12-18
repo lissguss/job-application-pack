@@ -4,6 +4,10 @@
 
 Мастер-резюме — полный документ со всем вашим опытом, проектами и результатами. Шаблон структуры: `assets/resume-template.docx`.
 
+## Скачать
+
+[Скачать job-application-pack.zip](https://github.com/lissguss/job-application-pack/releases/latest/download/job-application-pack.zip)
+
 ## Как работает скилл
 
 1. Находит мастер-резюме и проверяет его структуру.
